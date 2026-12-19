@@ -7,3 +7,4 @@ function greet(name) {
 }
 
 console.log(greet("SDM Intern"));
+console.log("Today's date:", new Date().toDateString());
